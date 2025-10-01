@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Navigateur | Calculateur d'Empreinte Carbone Numérique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🌍 Eco-Navigateur</h1>
+            <p>Estimez l'empreinte carbone annuelle de vos usages numériques.</p>
+        </header>
+
+        <main>
+            <section class="inputs">
+                <h2>Mes usages hebdomadaires</h2>
+
+                <div class="form-group">
+                    <label for="streaming-hd">Streaming Vidéo (HD)</label>
+                    <div class="slider-container">
+                        <input type="range" id="streaming-hd" min="0" max="40" value="5" step="0.5">
+                        <span id="streaming-hd-value">5 h</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="streaming-4k">Streaming Vidéo (4K)</label>
+                    <div class="slider-container">
+                        <input type="range" id="streaming-4k" min="0" max="40" value="1" step="0.5">
+                        <span id="streaming-4k-value">1 h</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="social-media">Réseaux Sociaux (vidéos)</label>
+                    <div class="slider-container">
+                        <input type="range" id="social-media" min="0" max="40" value="7" step="0.5">
+                        <span id="social-media-value">7 h</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="video-call">Visioconférence (HD)</label>
+                    <div class="slider-container">
+                        <input type="range" id="video-call" min="0" max="40" value="2" step="0.5">
+                        <span id="video-call-value">2 h</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="browsing">Navigation Web Classique</label>
+                    <div class="slider-container">
+                        <input type="range" id="browsing" min="0" max="40" value="10" step="0.5">
+                        <span id="browsing-value">10 h</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Ma localisation</label>
+                    <select id="country">
+                        <option value="france">France</option>
+                        <option value="germany">Allemagne</option>
+                        <option value="usa">États-Unis</option>
+                        <option value="belgium">Belgique</option>
+                        <option value="spain">Espagne</option>
+                        <option value="italy">Italie</option>
+                        <option value="uk">Royaume-Uni</option>
+                        <option value="world">Moyenne Mondiale</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="results">
+                <h2>Votre impact annuel estimé</h2>
+                <div class="result-item" id="co2-result">
+                    <span class="value" id="co2-value">...</span>
+                    <span class="label">kg de CO₂</span>
+                </div>
+                <div class="equivalents">
+                    <p>C'est l'équivalent de :</p>
+                    <ul>
+                        <li>🚗 <span id="car-value">...</span> km en voiture</li>
+                        <li>🌳 <span id="tree-value">...</span> arbres pour absorber ce CO₂</li>
+                    </ul>
+                </div>
+                <div class="details">
+                    <h4>Détails du calcul :</h4>
+                    <p>Consommation de données : <strong id="data-value">...</strong> Go/an</p>
+                    <p>Consommation électrique : <strong id="energy-value">...</strong> kWh/an</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Avertissement : Ce calcul est une estimation basée sur des moyennes. Les valeurs réelles peuvent varier. L'objectif est de donner un ordre de grandeur pour sensibiliser à l'impact du numérique.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
